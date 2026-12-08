@@ -1,0 +1,14 @@
+[package]
+name = "tr2013-sound-patcher"
+version = "1.0.0"
+edition = "2021"
+description = "Fixes missing in-game sound in Tomb Raider (2013) by forcing FMOD to use DirectSound"
+
+[dependencies]
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
